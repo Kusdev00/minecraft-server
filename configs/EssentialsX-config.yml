@@ -1,0 +1,157 @@
+###############################################################################
+# EssentialsX config.yml
+# Location: /opt/minecraft/plugins/Essentials/config.yml
+# 
+# Key sections: teleportation, homes, economy, chat
+###############################################################################
+
+# ##############################################################################
+# # TELEPORTATION
+# ##############################################################################
+
+teleport:
+    # Teleport delay in seconds (0 = instant)
+    delay: 3
+    # Cooldown between teleports in seconds
+    cooldown: 5
+    # Invincibility after teleport (seconds)
+    invulnerability: 5
+
+# ##############################################################################
+# # HOMES
+# ##############################################################################
+
+homes:
+    # Default number of homes a player can set
+    default: 3
+    # Per-group overrides (requires permissions plugin)
+    # vip: 5
+    # admin: 10
+
+# ##############################################################################
+# # TPA / TELEPORT REQUESTS
+# ##############################################################################
+
+teleportrequest:
+    # TPA request timeout (seconds)
+    timeout: 60
+    # Accept / Decline commands
+    accept-command: tpaccept
+    decline-command: tpdeny
+
+# ##############################################################################
+# # SPAWN
+# ##############################################################################
+
+spawn:
+    # New players spawn at world spawn
+    newbie-spawn:
+        enable: false
+        world: world
+    # Respawn at bed/anchor if available
+    respawn-at-home: true
+    # Respawn at spawn if no bed
+    respawn-listener-priority: high
+
+# ##############################################################################
+# # ECONOMY (requires Vault)
+# ##############################################################################
+
+economy:
+    # Starting balance
+    starting-balance: 1000
+    # Minimum pay amount
+    min-money: 0.01
+    # Maximum balance
+    max-money: 10000000000000
+    # Currency symbol
+    currency-symbol: '$'
+    # Format
+    currency-format: '%s%.2f'
+
+# ##############################################################################
+# # CHAT
+# ##############################################################################
+
+chat:
+    # Chat radius (0 = global)
+    radius: 0
+    # Chat format
+    format: '<{DISPLAYNAME}> {MESSAGE}'
+    # Nickname max length
+    nickname-max-length: 20
+
+# ##############################################################################
+# # GENERAL SETTINGS
+# ##############################################################################
+
+# Override Minecraft's /help command
+override-help: true
+
+# Auto-afk kick (minutes, 0 = disabled)
+auto-afk: 10
+auto-afk-kick: -1
+
+# Max fly speed
+max-fly-speed: 0.8
+max-walk-speed: 0.8
+
+# Disable certain commands
+disabled-commands: []
+
+# MOTD on join
+enable-motd: true
+motd: '&aWelcome to the server!'
+
+# Join/Leave messages
+hide-join-quit-messages: false
+
+# Death messages
+death-messages: true
+
+# World-specific spawn per world
+respawn-priority: 'home,bed,anchor,spawn'
+
+# Allow /back to return to death location
+respawn-listener-priority: high
+
+# ##############################################################################
+# # ANTI-GRIEF / PROTECTION
+# ##############################################################################
+
+# Prevent certain item drops
+item-drops-blacklist: []
+
+# Spawn mob limits
+mob-spawn:
+    limit: 10
+    interval: 3
+
+# ##############################################################################
+# # PERFORMANCE
+# ##############################################################################
+
+# Max number of pages in /list
+max-pages: 10
+
+# Near radius for /near command
+near-radius: 200
+near-default-radius: 200
+
+# ##############################################################################
+# # OVERRIDES
+# ##############################################################################
+
+# Override vanilla commands
+overridden-commands:
+    - help
+    - msg
+    - spawn
+    - home
+    - sethome
+    - delhome
+    - tpa
+    - tpaccept
+    - tpdeny
+    - back
+    - warp

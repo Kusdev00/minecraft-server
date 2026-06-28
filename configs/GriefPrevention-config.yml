@@ -1,0 +1,124 @@
+###############################################################################
+# GriefPrevention config.yml
+# Location: /opt/minecraft/plugins/GriefPrevention/config.yml
+###############################################################################
+
+GriefPrevention:
+    ###########################################################################
+    # Claims
+    ###########################################################################
+    Claims:
+        # Mode: Survival (players claim land), Creative (no claims needed), or Disabled
+        Mode: Survival
+        
+        # Prevent blocks from being placed above the build limit
+        PreventTheft: true
+        
+        # Protect buttons/levers/etc
+        LockWoodenDoors: false
+        LockTrapDoors: false
+        LockFenceGates: false
+        EnderPearlsRequireAccessTrust: true
+        ProtectHorses: true
+        ProtectLlamas: true
+        ProtectDonkeys: true
+        ProtectMules: true
+        
+        # How many claim blocks a player starts with
+        InitialBlocks: 100
+        
+        # Blocks earned per hour of play (accrued)
+        BlocksAccruedPerHour: 100
+        
+        # Max accrued blocks (cap)
+        MaxAccruedBlocks: 80000
+        
+        # Blocks earned when a player kills a siege-mode attacker
+        AbandonReturnRatio: 1.0
+        
+        # Minimum and maximum claim size (in blocks, area)
+        MinimumArea: 100
+        MinimumWidth: 5
+        MaximumDepth: 0
+        
+        # Maximum number of claims per player
+        MaxClaimsPerPlayer: 100
+        
+        # Whether to automatically extend claims downward
+        AutomaticNewPlayerClaimsRadius: 4
+        
+        # Whether to require claim blocks for creation
+        CreationRequiresWorldGuardBuildPermission: false
+        
+        # Whether to allow admin claims in creative worlds
+        VillagerTradingRequiresTrust: true
+        
+        # Protects against pistons pushing blocks into claims
+        PistonsProtected: true
+        
+        # Commands which require /ContainerTrust in claims
+        CommandsRequiringAccessTrust: []
+        
+    ###########################################################################
+    # Spam
+    ###########################################################################
+    Spam:
+        Enabled: false
+        CooldownSeconds: 30
+        LoginCooldownSeconds: 60
+        WhisperCooldownSeconds: 30
+        WarningMessage: Please limit your messaging speed.
+        BanMessage: Spam ban applied.
+        AllowedIpAddresses: 127.0.0.1
+        DeathMessageCooldownSeconds: 60
+        LogoutMessageCooldownSeconds: 0
+        EnabledInConfig: false
+        BanAfterWarnings: 5
+        
+    ###########################################################################
+    # PvP
+    ###########################################################################
+    PvP:
+        RulesEnabledInWorld:
+            world: true
+            world_nether: true
+            world_the_end: true
+        # Protect players who haven't opted into PvP
+        ProtectFreshSpawns: true
+        # Punishment for PvP kills
+        PunishLogout: true
+        # Allow players to teleport to each other during combat
+        AllowCombatItemDrop: false
+        # Combat tag duration in seconds
+        CombatTagDurationSeconds: 15
+        
+    ###########################################################################
+    # Economy (requires Vault)
+    ###########################################################################
+    Economy:
+        ClaimBlocksMaxBonus: 0
+        ClaimBlocksPurchaseCost: 0.0
+        ClaimBlocksSellValue: 0.0
+        
+    ###########################################################################
+    # Commands
+    ###########################################################################
+    CommandTrust:
+        # Commands that require /Trust in a claim
+        RequireTrust: []
+        
+    ###########################################################################
+    # Database
+    ###########################################################################
+    Database:
+        URL: ''
+        UserName: ''
+        Password: ''
+        
+    ###########################################################################
+    # Mods (ignored for vanilla)
+    ###########################################################################
+    Mods:
+        BlockIdsRequiringAccessTrust: []
+        BlockIdsRequiringContainerTrust: []
+        BlockIdsRequiringBuildTrust: []

@@ -1,0 +1,103 @@
+###############################################################################
+# WorldGuard world/default config.yml
+# Location: /opt/minecraft/plugins/WorldGuard/worlds/world/config.yml
+###############################################################################
+
+#
+# World-specific configuration for 'world'
+#
+
+#
+# Regions (defined in regions.yml, not here)
+#
+regions:
+    max-region-count:
+        default: 7
+    max-region-area:
+        default: 50000
+
+#
+# Simulation/Protection flags for this world
+#
+simulation:
+    Disable-Fly-Zones: ""
+    Disable-Elytra-Zones: ""
+    Disable-Chat-Zones: "" # Blocked for these worlds
+
+#
+# Summary on login
+#
+summary-on-start: true
+op-perms: true
+build-permission-nodes:
+    enable: true
+
+#
+# Claim only
+#
+claim-only-inside-existing-regions: false
+
+#
+# Max claims
+#
+max-claim-size:
+    x: 1000
+    y: 255
+    z: 1000
+
+#
+# Protection flags (default state for unclaimed areas)
+#
+protection:
+    # These flags apply to areas not covered by a region
+    # good to prevent grief in wilderness
+    creeper-explosions: deny
+    wither-explosions: deny
+    ghast-fireball: deny
+    other-explosion: deny
+    enderman-grief: deny
+    ravager-grief: deny
+    fire-spread: deny
+    lava-fire: deny
+    lightning: deny
+    water-flow: allow
+    lava-flow: allow
+    snow-fall: allow
+    snow-melt: allow
+    ice-form: allow
+    ice-melt: allow
+    mushroom-spread: allow
+    leaf-decay: allow
+    grass-growth: allow
+    mycelium-spread: allow
+    vine-growth: allow
+    rock-growth: allow
+    cultivation: deny
+    soil-dry: allow
+    entities-block-destruction: deny
+    entity-painting-destroy: deny
+    entity-item-frame-destroy: deny
+    mob-damage: deny
+    mobs-block-spawning: deny
+    animal-spawning: allow
+    exp-drops: allow
+    item-pickup: allow
+    item-drop: allow
+    pvp: deny
+    sleep: deny
+    chest-access: deny
+    ride: deny
+    lightning: deny
+    give-items: deny
+    vehicle-place: deny
+    vehicle-destroy: deny
+    snow-trail: deny
+    eject-from-warp: deny
+    chorus-fruit-teleport: deny
+    interact: deny
+    block-break: deny
+    block-place: deny
+    use: deny
+    damage-animals: deny
+    frost-walker: deny
+    lure: deny

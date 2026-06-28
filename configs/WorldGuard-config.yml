@@ -1,0 +1,97 @@
+###############################################################################
+# WorldGuard config.yml
+# Location: /opt/minecraft/plugins/WorldGuard/config.yml
+#
+# Generated on first run — paste this to override defaults
+###############################################################################
+
+#
+# WorldGuard's main configuration file
+#
+# This is the global configuration file. Anything placed into here will
+# apply to all worlds. Each world also has its own configuration file
+# in its own folder.
+#
+
+regions:
+    # Enable the region support. Set to false to disable region protection.
+    enable: true
+    # Where region data is stored. A delay is applied to avoid writing
+    # to disk on every block change.
+    claim-containers: true
+    # Maximum region count per player (-1 for unlimited)
+    max-region-count:
+        default: 7
+    # Maximum region volume (in blocks) a player can claim
+    max-region-area:
+        default: 50000
+    # How to save region data
+    sqlite:
+        uri: sqlite://plugins/WorldGuard/regions.sqlite
+
+#
+# Block/inventory interaction
+#
+interaction:
+    # Allow opening chests/containers in non-owned areas
+    chest-protection: false
+
+#
+# Player damage
+#
+player-damage:
+    # Disable damage to invincible players (God mode)
+    invincibility-removes-mobs: false
+
+#
+# Spawn protection override
+#
+spawn-protection:
+    # Radius around spawn that non-ops can't build in (set to 0 if using region)
+    radius: 0
+
+#
+# Security
+#
+security:
+    # Deop players who teleport/deop
+    deop-on-join: false
+    # Block players in the global forceloaded chunks
+    block-in-game-op: false
+
+#
+# Physics/Redstone
+#
+physics:
+    # Disable piston spread (prevents bypass)
+    no-physics-gravel: false
+    no-physics-sand: false
+    # Allow lava to spread
+    allow-lava-spread: true
+    allow-water-spread: true
+    allow-liquid-chunk-fill: true
+    # Disable fire spread
+    prevent-water-damage: []
+
+#
+# Block limits
+#
+block-ticks:
+    # Disable certain block tick
+    disable-block-tick: []
+
+#
+# Dynmap (if used)
+#
+dynmap:
+    use-region-priotities: true
+    dynmap-boost: false
+
+#
+# Events
+#
+event-handlers:
+    # Enable player kill event handler
+    on-player-kill: false
+    # Enable join handler
+    on-join: false

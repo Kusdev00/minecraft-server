@@ -1,0 +1,126 @@
+###############################################################################
+# CoreProtect config.yml
+# Location: /opt/minecraft/plugins/CoreProtect/config.yml
+###############################################################################
+
+# CoreProtect — Block logging and grief rollback
+# https://coreprotect.net/
+
+# ##############################################################################
+# # DATABASE
+# ##############################################################################
+
+database:
+    # Database type: sqlite (default) or mysql
+    type: sqlite
+    # MySQL settings (only if type: mysql)
+    host: localhost
+    port: 3306
+    database: minecraft
+    username: root
+    password: ''
+
+# ##############################################################################
+# # LOGGING
+# ##############################################################################
+
+logging:
+    # Block place/break
+    block: true
+    # Natural block changes (fire spread, etc) — set false to reduce DB size
+    natural-block: false
+    # Entity kills (player kills mob, etc)
+    entity-kills: true
+    # Sign text changes
+    sign-text: true
+    # Player interactions (chests, doors, etc)
+    player-interactions: true
+    # Commands executed
+    commands: true
+    # Player chat messages
+    chat: false
+    # Sessions (login/logout)
+    sessions: true
+    # Container transactions (chest/furnace/etc)
+    containers: true
+    # Entities (item frames, paintings, etc)
+    entities: true
+    # Structure growth (trees, mushrooms)
+    structure-growth: false
+    # Weather changes
+    weather: false
+
+# ##############################################################################
+# # ROLLBACK
+# ##############################################################################
+
+rollback:
+    # Max rollback radius
+    max-radius: 100
+    # Max rollback time (in days)
+    max-time: 7d
+    # Items to skip during rollback
+    skip-items: false
+    # Restore air blocks (for undo)
+    restore-air: false
+
+# ##############################################################################
+# # PURGE (auto-cleanup)
+# ##############################################################################
+
+purge:
+    # Enable auto-purge of old data
+    enabled: true
+    # Days to keep data (older data is deleted)
+    days: 30
+    # Purge interval in hours
+    interval: 24
+    # Tables to purge
+    tables:
+        - co_block
+        - co_session
+        - co_chat
+        - co_command
+        - co_entity
+        - co_skull
+
+# ##############################################################################
+# # NETWORK
+# ##############################################################################
+
+network:
+    # Enable API for other plugins
+    api: true
+    # Network port (for multi-server setups)
+    port: 0
+
+# ##############################################################################
+# # GENERAL
+# ##############################################################################
+
+# Check for updates on startup
+check-updates: true
+
+# Verbose logging (debug)
+verbose: false
+
+# Use MySQL even for small servers (better performance at scale)
+mysql: false
+
+# Default radius for /co inspect
+default-radius: 10
+
+# Inspect tool (default: wooden pickaxe)
+inspect-tool: WOODEN_PICKAXE
+
+# Lookup max results
+lookup-max-results: 1500
+
+# Radius default
+radius-default: 10
+
+# Language
+language: en
+
+# API enabled
+api-enabled: true
